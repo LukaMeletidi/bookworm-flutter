@@ -1,17 +1,12 @@
-# bookworm
+# BookWorm
 
-A new Flutter project.
+A book tracker built with Flutter. Search books, save them to shelves and track what you read.
 
-## Getting Started
+Work in progress.
 
-This project is a starting point for a Flutter application.
+## Planned stack
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Dio for the Open Library REST API
+- Cubit (flutter_bloc) for state
+- Drift for the local shelves
+- go_router for navigation
