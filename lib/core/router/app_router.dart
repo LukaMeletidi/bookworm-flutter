@@ -1,6 +1,6 @@
 import 'package:bookworm/core/shell/app_shell.dart';
 import 'package:bookworm/features/search/presentation/search_screen.dart';
-import 'package:bookworm/features/search/presentation/shelf_screen.dart';
+import 'package:bookworm/features/shelf/presentation/shelf_screen.dart';
 import 'package:go_router/go_router.dart';
 
 final appRouter = GoRouter(
