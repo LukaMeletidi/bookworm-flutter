@@ -1,5 +1,5 @@
 import 'package:bookworm/core/network/api_exceptions.dart';
-import 'package:bookworm/features/domain/book_search_result.dart';
+import 'package:bookworm/features/search/domain/book_search_result.dart';
 import 'package:bookworm/features/search/data/book_dto.dart';
 import 'package:dio/dio.dart';
 
