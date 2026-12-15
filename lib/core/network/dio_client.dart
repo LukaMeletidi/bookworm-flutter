@@ -3,7 +3,7 @@ import 'package:flutter/foundation.dart';
 
 const openLibraryBaseUrl = 'https://openlibrary.org';
 
-Dio createDie() {
+Dio createDio() {
   final dio = Dio(
     BaseOptions(
       baseUrl: openLibraryBaseUrl,
