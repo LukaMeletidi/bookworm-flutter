@@ -14,6 +14,8 @@ class SearchCubit extends Cubit<SearchState> {
   final BookSearchRepository _repository;
   final Duration debounce;
 
+  static const minQueryLength = 3;
+
   Timer? _timer;
   int _requestId = 0;
 
@@ -21,7 +23,7 @@ class SearchCubit extends Cubit<SearchState> {
     _timer?.cancel();
     final query = text.trim();
 
-    if (query.isEmpty) {
+    if (query.length < minQueryLength) {
       _requestId++;
       emit(const SearchState());
       return;

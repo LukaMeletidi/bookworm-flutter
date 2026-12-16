@@ -7,7 +7,7 @@ void main() {
     await tester.pumpWidget(const BookWormApp());
     await tester.pumpAndSettle();
 
-    expect(find.text('Search books here'), findsOneWidget);
+    expect(find.text('Search for a book to get started'), findsOneWidget);
 
     await tester.tap(find.byIcon(Icons.bookmarks_outlined));
     await tester.pumpAndSettle();

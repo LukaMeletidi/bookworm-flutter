@@ -228,4 +228,15 @@ void main() {
       ),
     ],
   );
+
+  blocTest<SearchCubit, SearchState>(
+    'does not search when the text is shorter than 3 characters',
+    build: buildCubit,
+    act: (cubit) => cubit.queryChanged('du'),
+    wait: const Duration(milliseconds: 50),
+    expect: () => <SearchState>[],
+    verify: (_) {
+      verifyNever(() => repository.search('du'));
+    },
+  );
 }
