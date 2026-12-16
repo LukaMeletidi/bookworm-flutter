@@ -25,7 +25,9 @@ class SearchCubit extends Cubit<SearchState> {
 
     if (query.length < minQueryLength) {
       _requestId++;
-      emit(const SearchState());
+      if (state != const SearchState()) {
+        emit(const SearchState());
+      }
       return;
     }
 
